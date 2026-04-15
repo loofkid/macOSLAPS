@@ -14,3 +14,6 @@ xcuserdata/
 .DS_Store
 .Trashes
 *.swp
+
+## VSCode
+.vscode/
